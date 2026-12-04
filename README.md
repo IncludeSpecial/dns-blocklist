@@ -9,6 +9,10 @@ Raw URL (add as a custom DNS blocklist):
 
     https://raw.githubusercontent.com/IncludeSpecial/dns-blocklist/main/merged/adguard-hagezi-merged-dns.txt
 
+Optional (aggressive) supplement: merged/supplement-superadblocktest.txt (62 rules). It is not part of the main list. Add it only if you want extra coverage for tests such as superadblocktest; it can break Google Tag Manager, Facebook login and consent banners.
+
+    https://raw.githubusercontent.com/IncludeSpecial/dns-blocklist/main/merged/supplement-superadblocktest.txt
+
 The list is a snapshot (see `merged/manifest.json` for source versions, hashes and counts). It is not
 updated automatically; rebuild with `fetch-lists.mjs` (download, Node.js) + `merge.py` (merge) + `verify.py` (checks).
 
